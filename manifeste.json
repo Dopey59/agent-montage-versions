@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.6",
-  "sha256": "53c2771e5e3858ecca23b9d767398501c9f11a659e83e3c27d5e739922b76929",
-  "taille": 171750,
+  "version": "2026.12.08.7",
+  "sha256": "cc1c3ab52de836053210ab07daac090cc068ba675baabe373ec43a7a29696bd0",
+  "taille": 176193,
   "installateur": 1,
-  "notes": "jusqu'à 15 Shorts pour un live de plus de 3 heures",
+  "notes": "Nouvelle page de suivi du montage en cours (étapes, pourcentage, aperçu des rushs), résultat en grille de vignettes, filtres dans Mes montages, petites animations.",
   "paquet": "paquet.bin"
 }
