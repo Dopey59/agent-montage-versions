@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.1",
-  "sha256": "a45f8299417e67d3846796e3fbbca0afc1c23b0cb0319780207b4f34b710ebe4",
-  "taille": 170221,
+  "version": "2026.12.08.2",
+  "sha256": "d0fa3c2e701a57e4380cedadb4f9ed89b31a8c7f12fde6ea691003a701054198",
+  "taille": 170718,
   "installateur": 1,
-  "notes": "mode Stream et mise à jour automatique",
+  "notes": "Shorts de stream plus courts, avancement plus clair",
   "paquet": "paquet.bin"
 }
