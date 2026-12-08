@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.7",
-  "sha256": "cc1c3ab52de836053210ab07daac090cc068ba675baabe373ec43a7a29696bd0",
-  "taille": 176193,
+  "version": "2026.12.08.8",
+  "sha256": "29107228739f6f9ae9aa1157d9502e17322c9a349b40a7ffefacf2d7a03636ab",
+  "taille": 176020,
   "installateur": 1,
-  "notes": "Nouvelle page de suivi du montage en cours (étapes, pourcentage, aperçu des rushs), résultat en grille de vignettes, filtres dans Mes montages, petites animations.",
+  "notes": "L'app te tutoie désormais partout.",
   "paquet": "paquet.bin"
 }
