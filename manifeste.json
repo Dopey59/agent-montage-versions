@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.8",
-  "sha256": "29107228739f6f9ae9aa1157d9502e17322c9a349b40a7ffefacf2d7a03636ab",
-  "taille": 176020,
+  "version": "2026.12.08.9",
+  "sha256": "5c3e8b02ad63a01765a59ba5f48928eb663de8db2d0621f98849d5522f157e16",
+  "taille": 177352,
   "installateur": 1,
-  "notes": "L'app te tutoie désormais partout.",
+  "notes": "Écran de résultat refait (vignettes et fiche), accueil et premier lancement alignés sur le nouveau design, étiquettes « Quand poster » corrigées.",
   "paquet": "paquet.bin"
 }
