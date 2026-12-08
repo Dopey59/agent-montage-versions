@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.9",
-  "sha256": "5c3e8b02ad63a01765a59ba5f48928eb663de8db2d0621f98849d5522f157e16",
-  "taille": 177352,
+  "version": "2026.12.08.10",
+  "sha256": "a4756ee3195c738fef6e26eea23ad4fc74120af05690696e3eef5385e29d19f1",
+  "taille": 179369,
   "installateur": 1,
-  "notes": "Écran de résultat refait (vignettes et fiche), accueil et premier lancement alignés sur le nouveau design, étiquettes « Quand poster » corrigées.",
+  "notes": "Réglages en page claire qui s'enregistre toute seule, suivi du montage ouvert dès le lancement, relance en un clic après un arrêt",
   "paquet": "paquet.bin"
 }
