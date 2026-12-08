@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.3",
-  "sha256": "671efb4a28ecb1e8dbfb7487e2f9449d7d4352af3469c2d131bc3638fc1d8d06",
-  "taille": 172470,
+  "version": "2026.12.08.4",
+  "sha256": "3746231ff551a1b4459f7bd6152da2ed588aaf33a54762d3bf297204efc02bfc",
+  "taille": 172937,
   "installateur": 1,
-  "notes": "durée des Shorts au choix, sous-titres plus petits sous le visage",
+  "notes": "Shorts de stream jamais trop courts",
   "paquet": "paquet.bin"
 }
