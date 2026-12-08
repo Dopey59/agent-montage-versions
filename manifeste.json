@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.5",
-  "sha256": "0bbc5e72f83f161a3bf531d5dac5fda15066a07a675f97d55e208e1036e4f0b8",
-  "taille": 171605,
+  "version": "2026.12.08.6",
+  "sha256": "53c2771e5e3858ecca23b9d767398501c9f11a659e83e3c27d5e739922b76929",
+  "taille": 171750,
   "installateur": 1,
-  "notes": "un stream donne jusqu'à 8 Shorts",
+  "notes": "jusqu'à 15 Shorts pour un live de plus de 3 heures",
   "paquet": "paquet.bin"
 }
