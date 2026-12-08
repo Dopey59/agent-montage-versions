@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.08.10",
-  "sha256": "a4756ee3195c738fef6e26eea23ad4fc74120af05690696e3eef5385e29d19f1",
-  "taille": 179369,
+  "version": "2026.12.09.1",
+  "sha256": "362361899226c4e54d13f8048337a912b58429de3c642c832831f7897aab4223",
+  "taille": 182972,
   "installateur": 1,
-  "notes": "Réglages en page claire qui s'enregistre toute seule, suivi du montage ouvert dès le lancement, relance en un clic après un arrêt",
+  "notes": "Un montage qui échoue t'explique pourquoi et propose quoi faire ; file d'attente que tu peux réordonner",
   "paquet": "paquet.bin"
 }
