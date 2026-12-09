@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.09.1",
-  "sha256": "362361899226c4e54d13f8048337a912b58429de3c642c832831f7897aab4223",
-  "taille": 182972,
+  "version": "2026.12.09.2",
+  "sha256": "8b22eae08f555f28dcf58bd7a346138ff9f52a7c8ab31834f3985d7bcf1c2436",
+  "taille": 1017708,
   "installateur": 1,
-  "notes": "Un montage qui échoue t'explique pourquoi et propose quoi faire ; file d'attente que tu peux réordonner",
+  "notes": "Choisis le nombre de vidéos courtes en déposant tes rushs ; connexion TikTok en un clic avec ton code d'accès",
   "paquet": "paquet.bin"
 }
