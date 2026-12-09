@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.09.2",
-  "sha256": "8b22eae08f555f28dcf58bd7a346138ff9f52a7c8ab31834f3985d7bcf1c2436",
-  "taille": 1017708,
+  "version": "2026.12.10.1",
+  "sha256": "577aa23065964acb85246b552c4e8f996f755adbf8e58c0aa53293792b6074e0",
+  "taille": 1017778,
   "installateur": 1,
-  "notes": "Choisis le nombre de vidéos courtes en déposant tes rushs ; connexion TikTok en un clic avec ton code d'accès",
+  "notes": "Pendant la bêta, plus aucune limite de montages par mois",
   "paquet": "paquet.bin"
 }
