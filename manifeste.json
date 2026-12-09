@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.1",
-  "sha256": "577aa23065964acb85246b552c4e8f996f755adbf8e58c0aa53293792b6074e0",
-  "taille": 1017778,
+  "version": "2026.12.10.2",
+  "sha256": "8e54d1ece2fa17f8d8bf46b6e837dab14524c964fd3998ce6b4a9e03f3160a3d",
+  "taille": 1018531,
   "installateur": 1,
-  "notes": "Pendant la bêta, plus aucune limite de montages par mois",
+  "notes": "L'ordinateur ne se met plus en veille pendant un montage",
   "paquet": "paquet.bin"
 }
