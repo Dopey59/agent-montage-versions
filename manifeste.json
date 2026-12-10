@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.2",
-  "sha256": "8e54d1ece2fa17f8d8bf46b6e837dab14524c964fd3998ce6b4a9e03f3160a3d",
-  "taille": 1018531,
+  "version": "2026.12.10.3",
+  "sha256": "3c6ddfed3a88bfc387a3a3c8044aae4ae5eaa13852ec7ab76d19736bacd7d534",
+  "taille": 1039506,
   "installateur": 1,
-  "notes": "L'ordinateur ne se met plus en veille pendant un montage",
+  "notes": "Nouveau design plus aéré, onglet Tarifs, Réglages en onglets et pilote automatique pour Studio",
   "paquet": "paquet.bin"
 }
