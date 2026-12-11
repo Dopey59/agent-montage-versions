@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.11.1",
-  "sha256": "a0c61c2b6612a2f38bb084da711d7e1608d66f4d823cbe1e1984fb001280bff1",
-  "taille": 1041172,
+  "version": "2026.12.11.2",
+  "sha256": "b12d9096b00d66f42a360eee1776454594024d4ae75be82a63beb5e3b50602d3",
+  "taille": 1041169,
   "installateur": 1,
-  "notes": "Drush vérifie que tes comptes TikTok et Instagram sont toujours connectés",
+  "notes": "Textes plus clairs : rien ne part sur tes réseaux sans ton clic",
   "paquet": "paquet.bin"
 }
