@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.10.3",
-  "sha256": "3c6ddfed3a88bfc387a3a3c8044aae4ae5eaa13852ec7ab76d19736bacd7d534",
-  "taille": 1039506,
+  "version": "2026.12.11.1",
+  "sha256": "a0c61c2b6612a2f38bb084da711d7e1608d66f4d823cbe1e1984fb001280bff1",
+  "taille": 1041172,
   "installateur": 1,
-  "notes": "Nouveau design plus aéré, onglet Tarifs, Réglages en onglets et pilote automatique pour Studio",
+  "notes": "Drush vérifie que tes comptes TikTok et Instagram sont toujours connectés",
   "paquet": "paquet.bin"
 }
