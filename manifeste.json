@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.1",
-  "sha256": "23eda44c0c213d58d6f9f4ded290e35c4d21d7f092ea3867d4ad9ccffdf3cbdc",
-  "taille": 1052573,
+  "version": "2026.12.13.2",
+  "sha256": "7fa436ca29cf527491c7caf559e53d4fb2cf5f9860cd90875d9ff918d91e3a4f",
+  "taille": 1052764,
   "installateur": 1,
-  "notes": "Ton offre refait : ton mois en un coup d'œil. Montage plus juste : chaque vidéo a un objectif avant la coupe, et une action n'est jamais séparée de son résultat.",
+  "notes": "Ton offre occupe toute la fenêtre, et s'aère quand elle est grande.",
   "paquet": "paquet.bin"
 }
