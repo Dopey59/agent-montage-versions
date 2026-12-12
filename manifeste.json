@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.12.2",
-  "sha256": "443f544a607479cc5c4328768644415d7bf88a2fd49b7afa2c73095b360495ef",
-  "taille": 1050787,
+  "version": "2026.12.13.1",
+  "sha256": "23eda44c0c213d58d6f9f4ded290e35c4d21d7f092ea3867d4ad9ccffdf3cbdc",
+  "taille": 1052573,
   "installateur": 1,
-  "notes": "Correctif : les boutons Passer à Créateur et Passer à Studio ouvrent bien le site.",
+  "notes": "Ton offre refait : ton mois en un coup d'œil. Montage plus juste : chaque vidéo a un objectif avant la coupe, et une action n'est jamais séparée de son résultat.",
   "paquet": "paquet.bin"
 }
