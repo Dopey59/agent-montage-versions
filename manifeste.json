@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.11.2",
-  "sha256": "b12d9096b00d66f42a360eee1776454594024d4ae75be82a63beb5e3b50602d3",
-  "taille": 1041169,
+  "version": "2026.12.12.1",
+  "sha256": "d2503b91af3f4bce7943dd495b157f7aa952b27d090c9b15bc324aac503fbb81",
+  "taille": 1050568,
   "installateur": 1,
-  "notes": "Textes plus clairs : rien ne part sur tes réseaux sans ton clic",
+  "notes": "Crédits et formules : ton compteur de montages, l'onglet Mon offre et les recharges depuis le site. Alerte quand un réseau doit être reconnecté.",
   "paquet": "paquet.bin"
 }
