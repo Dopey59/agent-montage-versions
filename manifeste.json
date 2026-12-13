@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.4",
-  "sha256": "a3cb96dd14feefd2c9e369bb1b0c1781fd3169a4f39638bc34e686c890ae36ca",
-  "taille": 1062749,
+  "version": "2026.12.13.5",
+  "sha256": "b7f84cebf120e82c9f8f29d05a51fd202b70e0eddd8a918d7c0c59d1d89f6b20",
+  "taille": 1063455,
   "installateur": 1,
-  "notes": "Le montage des vlogs ne bloque plus à l'étape des décisions.",
+  "notes": "Le montage ne patiente plus sans rien dire : après un redémarrage il démarre tout de suite, et la vérification de la copie s'affiche.",
   "paquet": "paquet.bin"
 }
