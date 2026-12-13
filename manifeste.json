@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.3",
-  "sha256": "d0a6e6ad43faa24ca88ccaf0584321a4d018140b3b141d1181903efd497d267a",
-  "taille": 1062135,
+  "version": "2026.12.13.4",
+  "sha256": "a3cb96dd14feefd2c9e369bb1b0c1781fd3169a4f39638bc34e686c890ae36ca",
+  "taille": 1062749,
   "installateur": 1,
-  "notes": "Nouvel onglet Passages : rallonge ou raccourcis un passage mot par mot. L'aperçu montre la vraie image. Montage plus fiable sur les lives : la webcam est mieux trouvée, les alertes et animations à l'écran sont gardées quand tu y réagis, et les mots jamais prononcés ne s'affichent plus en sous-titres.",
+  "notes": "Le montage des vlogs ne bloque plus à l'étape des décisions.",
   "paquet": "paquet.bin"
 }
