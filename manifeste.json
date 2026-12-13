@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.13.2",
-  "sha256": "7fa436ca29cf527491c7caf559e53d4fb2cf5f9860cd90875d9ff918d91e3a4f",
-  "taille": 1052764,
+  "version": "2026.12.13.3",
+  "sha256": "d0a6e6ad43faa24ca88ccaf0584321a4d018140b3b141d1181903efd497d267a",
+  "taille": 1062135,
   "installateur": 1,
-  "notes": "Ton offre occupe toute la fenêtre, et s'aère quand elle est grande.",
+  "notes": "Nouvel onglet Passages : rallonge ou raccourcis un passage mot par mot. L'aperçu montre la vraie image. Montage plus fiable sur les lives : la webcam est mieux trouvée, les alertes et animations à l'écran sont gardées quand tu y réagis, et les mots jamais prononcés ne s'affichent plus en sous-titres.",
   "paquet": "paquet.bin"
 }
